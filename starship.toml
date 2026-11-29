@@ -15,18 +15,18 @@ $character"""
 
 add_newline = true
 
-palette = "claude"
+palette = "monochrome"
 
-[palettes.claude]
-bg_dir = "#D97757"
-bg_git = "#6A9BCC"
-bg_lang = "#141413"
-fg_dark = "#141413"
-fg_light = "#FAF9F5"
-grey = "#B0AEA4"
-green = "#788C5D"
-red = "#CC785C"
-yellow = "#D4A27F"
+[palettes.monochrome]
+bg_dir = "#FFFFFF"
+bg_git = "#000000"
+bg_lang = "#FFFFFF"
+fg_dark = "#000000"
+fg_light = "#000000"
+white = "#FFFFFF"
+green = "#FFFFFF"
+red = "#FFFFFF"
+yellow = "#FFFFFF"
 
 [directory]
 style = "fg:fg_dark bg:bg_dir bold"
@@ -44,11 +44,11 @@ read_only = " "
 
 [git_branch]
 symbol = ""
-style = "fg:fg_dark bg:bg_git bold"
-format = "[ 🌿 $symbol $branch ]($style)"
+style = "fg:white bg:bg_git bold"
+format = "[ 🪾 $branch ]($style)"
 
 [git_status]
-style = "fg:fg_dark bg:bg_git"
+style = "fg:white bg:bg_git"
 format = "[$all_status$ahead_behind ]($style)"
 conflicted = "🚨"
 ahead = "🚀${count}"
